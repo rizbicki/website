@@ -1,38 +1,33 @@
 {
-  "built_at": "2026-11-23T23:14:01+00:00",
-  "release_date": "2026-11-23",
+  "built_at": "2026-11-30T05:04:49+00:00",
+  "release_date": "2026-11-30",
   "files": [
     "INFLUD22-23-03-2026.csv",
     "INFLUD23-23-03-2026.csv",
     "INFLUD24-23-03-2026.csv",
-    "INFLUD25-23-11-2026.csv",
-    "INFLUD26-23-11-2026.csv"
+    "INFLUD25-30-11-2026.csv",
+    "INFLUD26-30-11-2026.csv"
   ],
-  "n_cases": 1074094,
-  "n_positive": 494681,
+  "n_cases": 1077287,
+  "n_positive": 496181,
   "models": {
     "virus": {
-      "iterations": 1766,
-      "train_rows": 543037
+      "iterations": 1827,
+      "train_rows": 544686
     },
     "age_bins": {
-      "iterations": 449
+      "iterations": 203
     },
     "positivity": {
-      "iterations": 4682
+      "iterations": 5000
     },
     "delay": {
-      "iterations": 653
+      "iterations": 619
     }
   },
-  "source_commit": "b721d7560fdb2fe16f12b7515918eadd2c504b10",
-  "tag": "build-45511505120-1",
-  "archive_url": "https://github.com/rizbicki/vidas-dashboard/releases/download/build-45511505120-1/vidas-dashboard.zip",
-  "sha256": "754649452c48dc03602ced92357ee4ebb76fa6d8428ea459bed3faf93246f76a",
-  "workflow_run": "https://github.com/rizbicki/vidas-dashboard/actions/runs/45511505120",
-  "based_on": "build-45281127109-1",
-  "infogripe": {
-    "updated": "2026-11-24",
-    "last_epi": 202646
-  }
+  "source_commit": "47e8fdc72098ad82f68fcc503ff3b544c80f8378",
+  "tag": "build-46352153279-1",
+  "archive_url": "https://github.com/rizbicki/vidas-dashboard/releases/download/build-46352153279-1/vidas-dashboard.zip",
+  "sha256": "4be1c7e448336f13a0475740ce5ffb5cbef50fd68e8305b44f57a7cf27946134",
+  "workflow_run": "https://github.com/rizbicki/vidas-dashboard/actions/runs/46352153279"
 }
