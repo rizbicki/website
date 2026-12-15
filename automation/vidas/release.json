@@ -26,8 +26,13 @@
     }
   },
   "source_commit": "c0c1b334dc5b5923284ebda05275f1ceb4015ad7",
-  "tag": "build-48449116600-1",
-  "archive_url": "https://github.com/rizbicki/vidas-dashboard/releases/download/build-48449116600-1/vidas-dashboard.zip",
-  "sha256": "b387e0d363f227d6d2a32164e21ad996078c138e82a1aeaf403cf86750454706",
-  "workflow_run": "https://github.com/rizbicki/vidas-dashboard/actions/runs/48449116600"
+  "tag": "build-49492427260-1",
+  "archive_url": "https://github.com/rizbicki/vidas-dashboard/releases/download/build-49492427260-1/vidas-dashboard.zip",
+  "sha256": "302032c137a9b7e4e2110d66d5632d4b8f6a32d20417c51fb1f72e282b56277c",
+  "workflow_run": "https://github.com/rizbicki/vidas-dashboard/actions/runs/49492427260",
+  "based_on": "build-48449116600-1",
+  "infogripe": {
+    "updated": "2026-12-15",
+    "last_epi": 202649
+  }
 }
