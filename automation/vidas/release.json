@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-15T09:40:35+00:00",
+  "built_at": "2026-12-21T20:50:05+00:00",
   "release_date": "2026-12-07",
   "files": [
     "INFLUD22-23-03-2026.csv",
@@ -25,9 +25,9 @@
       "iterations": 489
     }
   },
-  "source_commit": "fcb058c98665afc0dad2974d8661c00cf8e5880f",
-  "tag": "build-49499757532-1",
-  "archive_url": "https://github.com/rizbicki/vidas-dashboard/releases/download/build-49499757532-1/vidas-dashboard.zip",
-  "sha256": "ce70ca50365b2639c151e15a36a2737cda7b405b7bf84b2f60e84faa096322e0",
-  "workflow_run": "https://github.com/rizbicki/vidas-dashboard/actions/runs/49499757532"
+  "source_commit": "a088cd83caa92230892c5e4afcf54414e5a4ca8b",
+  "tag": "build-50889443051-1",
+  "archive_url": "https://github.com/rizbicki/vidas-dashboard/releases/download/build-50889443051-1/vidas-dashboard.zip",
+  "sha256": "d1a9107d824a7ca4dab44377570e1282b77eafec1373ae23579eb79b76e03df0",
+  "workflow_run": "https://github.com/rizbicki/vidas-dashboard/actions/runs/50889443051"
 }
